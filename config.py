@@ -1,3 +1,8 @@
 CURRENCY = "USD"
-TAX_RATE = 0.06
+
+
 DISCOUNT = 0.15
+
+TAX_RATE = 0.08
+
+
